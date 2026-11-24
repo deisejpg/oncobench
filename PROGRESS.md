@@ -3,23 +3,24 @@
 ## Current checkpoint
 
 - Active release: v0.1.
-- Session 1: repository foundation prepared.
-- Next session: 2 — design the fictional QC dataset and policy.
+- Sessions 1–2: repository foundation and synthetic QC dataset prepared.
+- Next session: 3 — implement the reference QC evaluator.
 
-### Session 2 checklist
+### Session 3 checklist
 
-- [ ] Define sample identifiers and a small set of generic QC fields.
-- [ ] Write a data dictionary and an explicitly fictional evaluation policy.
-- [ ] Create 10 fictional records covering complete, incomplete and borderline data.
-- [ ] Review the records and commit the dataset, dictionary and updated checkpoint.
+- [ ] Load the CSV and handle blank cells explicitly.
+- [ ] Implement the policy and return structured status, failing fields, and missing fields.
+- [ ] Verify inclusive boundaries and failure precedence with tests.
+- [ ] Commit the evaluator, tests, and updated checkpoint.
 
-**Stop here:** do not start the scoring functions or MCP server in session 2.
+**Stop here:** do not start benchmark question authoring or MCP integration in session 3.
 
 ## Session log
 
 | Session | Date | Outcome |
 | --- | --- | --- |
 | 1 | 2026-11-24 | Defined research question, v0.1 scope, release sequence and working-session rules. |
+| 2 | 2026-11-24 | Created ten fictional QC records, a data dictionary, and toy rules covering pass, fail, missingness, and inclusive boundaries. |
 
 ## Resume prompt
 

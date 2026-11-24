@@ -8,7 +8,7 @@ How accurately can an assistant apply a documented QC policy to fictional sample
 
 ## Status
 
-Planning — no evaluation results yet. The first release will contain a synthetic dataset, benchmark tasks, and deterministic scoring. MCP integration is planned for a subsequent release.
+The initial synthetic dataset and fictional QC policy are available. No benchmark evaluation results yet. The first release will add benchmark tasks and deterministic scoring. MCP integration is planned for a subsequent release.
 
 ## Scope
 
@@ -18,6 +18,9 @@ Planning — no evaluation results yet. The first release will contain a synthet
 
 ## Project navigation
 
+- [Synthetic QC records](qc_samples.csv): ten fictional sample-level records.
+- [Data dictionary](DATA_DICTIONARY.md): field meanings, units, and missing values.
+- [QC policy](QC_POLICY.md): fictional evaluation rules and status definitions.
 - [Roadmap](ROADMAP.md): releases and completion criteria.
 - [Progress](PROGRESS.md): session history and the next task.
 - [Decisions](DECISIONS.md): design choices and scope boundaries.

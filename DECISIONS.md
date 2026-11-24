@@ -15,3 +15,7 @@ Accepted 2026-11-24. Build structured expected answers and scoring in Python fir
 ## D004 — Evidence and uncertainty
 
 Accepted 2026-11-24. Benchmark outcomes will evaluate policy adherence, supporting record references and explicit recognition of missing information. Results assess benchmark behavior, not clinical suitability.
+
+## D005 — Explicit missingness and rule precedence
+
+Accepted 2026-11-24. Keep raw synthetic QC observations separate from derived outcomes. Use a CSV with blank metric values denoting missingness, and a documented toy policy with inclusive boundaries. A known rule violation takes precedence over missingness, while missing fields are still reported separately. This makes the benchmark objectively scorable without hiding uncertainty.
