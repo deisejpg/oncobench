@@ -1,0 +1,7 @@
+Percent end-to-end reads: 49.999%
+Total assigned amplicon reads: 484000
+Average base coverage depth: 420.1
+Target base coverage at 1x: 99.8%
+Target base coverage at 100x: 96.2%
+Target base coverage at 500x: 51.5%
+Uniformity of base coverage: 92.4%

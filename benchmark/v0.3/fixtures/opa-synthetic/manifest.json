@@ -1,0 +1,22 @@
+[
+  {
+    "run_id": "DEMO-RUN-01",
+    "sample_id": "CONTROL-DEMO-01",
+    "library_id": "DEMO-DNA-01",
+    "barcode": "DEMO-BC01",
+    "info": "Info.csv",
+    "coverage": "control-demo-01.stats.cov.txt",
+    "info_sha256": "2ae4d8acad9620639c5c4eb010ecb39e0d3063adcc53c89de8de8c578bdfab69",
+    "coverage_sha256": "481ec8dc753a048c1034c0f483c4f9cb7d3ec0e2be4756e61246f5dc56e484d1"
+  },
+  {
+    "run_id": "DEMO-RUN-02",
+    "sample_id": "CONTROL-DEMO-02",
+    "library_id": "DEMO-DNA-02",
+    "barcode": "DEMO-BC01",
+    "info": "run-02/Info.csv",
+    "coverage": "run-02/control-demo-02.stats.cov.txt",
+    "info_sha256": "befb02f9355c57da8c43a3027e875b402c46eeaa582553997bfd9af524bb7d7f",
+    "coverage_sha256": "69dd2a7d0805740bbaff1fd779a308a2e080317488c5e804d5ec157e0119845c"
+  }
+]

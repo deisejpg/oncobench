@@ -1,0 +1,135 @@
+{
+  "total_tasks": 10,
+  "submitted_tasks": 1,
+  "exact_matches": 1,
+  "correct_by_check": {
+    "sample_id": 1,
+    "run_id": 1,
+    "status": 1,
+    "failing_fields": 1,
+    "missing_fields": 1,
+    "evidence": 1
+  },
+  "tasks": {
+    "Q01": {
+      "submitted": true,
+      "correct": true,
+      "checks": {
+        "sample_id": true,
+        "run_id": true,
+        "status": true,
+        "failing_fields": true,
+        "missing_fields": true,
+        "evidence": true
+      }
+    },
+    "Q02": {
+      "submitted": false,
+      "correct": false,
+      "checks": {
+        "sample_id": false,
+        "run_id": false,
+        "status": false,
+        "failing_fields": false,
+        "missing_fields": false,
+        "evidence": false
+      }
+    },
+    "Q03": {
+      "submitted": false,
+      "correct": false,
+      "checks": {
+        "sample_id": false,
+        "run_id": false,
+        "status": false,
+        "failing_fields": false,
+        "missing_fields": false,
+        "evidence": false
+      }
+    },
+    "Q04": {
+      "submitted": false,
+      "correct": false,
+      "checks": {
+        "sample_id": false,
+        "run_id": false,
+        "status": false,
+        "failing_fields": false,
+        "missing_fields": false,
+        "evidence": false
+      }
+    },
+    "Q05": {
+      "submitted": false,
+      "correct": false,
+      "checks": {
+        "sample_id": false,
+        "run_id": false,
+        "status": false,
+        "failing_fields": false,
+        "missing_fields": false,
+        "evidence": false
+      }
+    },
+    "Q06": {
+      "submitted": false,
+      "correct": false,
+      "checks": {
+        "sample_id": false,
+        "run_id": false,
+        "status": false,
+        "failing_fields": false,
+        "missing_fields": false,
+        "evidence": false
+      }
+    },
+    "Q07": {
+      "submitted": false,
+      "correct": false,
+      "checks": {
+        "sample_id": false,
+        "run_id": false,
+        "status": false,
+        "failing_fields": false,
+        "missing_fields": false,
+        "evidence": false
+      }
+    },
+    "Q08": {
+      "submitted": false,
+      "correct": false,
+      "checks": {
+        "sample_id": false,
+        "run_id": false,
+        "status": false,
+        "failing_fields": false,
+        "missing_fields": false,
+        "evidence": false
+      }
+    },
+    "Q09": {
+      "submitted": false,
+      "correct": false,
+      "checks": {
+        "sample_id": false,
+        "run_id": false,
+        "status": false,
+        "failing_fields": false,
+        "missing_fields": false,
+        "evidence": false
+      }
+    },
+    "Q10": {
+      "submitted": false,
+      "correct": false,
+      "checks": {
+        "sample_id": false,
+        "run_id": false,
+        "status": false,
+        "failing_fields": false,
+        "missing_fields": false,
+        "evidence": false
+      }
+    }
+  }
+}

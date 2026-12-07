@@ -1,0 +1,31 @@
+# OncoBench references
+
+Sources reviewed on 2026-12-01. Use the document revision and exact analysis software version when translating a documented metric into a benchmark rule. Vendor documentation and linked datasets remain with their publishers.
+
+## Targeted oncology assays
+
+- **Oncomine Precision Assay GX (OPA).** The [assay overview](https://www.thermofisher.com/us/en/home/clinical/preclinical-companion-diagnostic-development/oncomine-oncology/oncomine-precision-assay.html) describes the Genexus workflow. The [OPA GX user guide, MAN0018508 rev. K](https://documents.thermofisher.com/TFS-Assets/LSG/manuals/MAN0018508_OncominePrecisionAssayGX_UG.pdf) documents the Genexus sample QC screens in chapter 9 and optional transfer for further analysis with Ion Reporter. Record which application produced a measurement.
+- **Oncomine Comprehensive Assay Plus (OCA+).** The [OCA+ user guide, MAN0018490 rev. H](https://documents.thermofisher.com/TFS-Assets/LSG/manuals/MAN0018490_OCA_Plus_UG.pdf) documents Torrent Suite run setup, Ion Reporter DNA and fusion analysis workflows, and endpoint-specific QC, including TMB. Use the workflow-specific rules.
+- **TruSight Oncology 500 (TSO500).** The [documentation index](https://support.illumina.com/sequencing/sequencing_kits/trusight-oncology-500/documentation.html) separates assay and analysis versions. The [DRAGEN TSO500 Analysis Software v1.1 Local guide, document 200014849 v00](https://sapac.support.illumina.com/content/dam/illumina-support/documents/documentation/chemistry_documentation/trusight/oncology-500/200014849_00_DRAGEN-trusight-oncology-500-analysis-software-v1_1-local-user-guide.pdf) includes DNA and RNA QC descriptions and guideline thresholds. The [DRAGEN 2.1.1 MetricsOutput.tsv documentation](https://support-docs.illumina.com/SW/DRAGEN_TSO500_v2.1/Content/SW/TSO500/MetricsOutput_TSO500v2.htm) describes the combined report for that version. Use the guide that matches the actual file; these links cover different releases.
+- **TSO500 demo data.** The [Illumina controls inventory](https://knowledge.illumina.com/software/tso500-tst170/software-tso500-tst170-reference_material-list/000010057) identifies a [BaseSpace solid-tumor DNA and RNA controls project](https://basespace.illumina.com/s/RfIEI4oB2ePi). Availability of a specific metrics file, software version, and terms for its reuse are tracked in the [source review](SOURCE_REVIEW.md).
+
+## Metric definitions and workflow boundaries
+
+- [Picard metric definitions](https://broadinstitute.github.io/picard/picard-metric-definitions.html) describe target coverage and other alignment-derived metrics. Some fields named `PCT_*` are represented as fractions.
+- [AMP/CAP oncology panel validation guidelines](https://pmc.ncbi.nlm.nih.gov/articles/PMC6941185/) provide background on panel validation and ongoing QC. The benchmark records the provenance and scope of each rule separately.
+- [Picard RNA-seq metrics](https://broadinstitute.github.io/picard/picard-metric-definitions.html#RnaSeqMetrics) give examples of bulk RNA alignment QC. Bulk expression QC is outside the planned OncoBench assay track.
+
+## Implementation references
+
+- [OpenAI Responses API](https://developers.openai.com/api/reference/resources/responses/methods/create) and [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) document the v0.2 run environment. See the [API quickstart](https://developers.openai.com/api/docs/quickstart) and [project key guide](https://help.openai.com/en/articles/9186755-managing-projects-in-the-api-platform) for credential setup.
+- [MCP Python SDK 1.26.0](https://pypi.org/project/mcp/1.26.0/) and [Responses tool calling](https://developers.openai.com/api/docs/guides/tools-programmatic-tool-calling) document the local MCP integration and model tool-call exchange.
+- [Python for macOS](https://docs.python.org/3.13/using/mac.html) and the [cryptography installation guide](https://cryptography.io/en/stable/installation/) cover environment setup and wheels.
+
+## Export files and field definitions
+
+- [Ion Reporter amplicon export](https://ionreporter.thermofisher.com/ionreporter/help/GUID-3AAF163A-92F1-4A4D-9596-F13E629BF2AB.html) documents the tab-separated `ampliconmetrics.csv` export, including assigned-read and end-to-end counts by strand and amplicon.
+- [Ion Reporter QC package](https://ionreporter.thermofisher.com/ir/help/GUID-92C8F8EC-009A-49B3-9C37-E64A8B6B391B.html) lists coverage at amplicon, gene, and analysis levels and a tab-separated variant-statistics file named `variome-stats.csv`.
+- [OPA GX coverageAnalysis report and export](https://documents.thermofisher.com/TFS-Assets/LSG/manuals/MAN0018508_OncominePrecisionAssayGX_UG.pdf#page=150) documents mapped reads, on-target percentage, mean base depth, and base coverage uniformity in the plugin summary. Download instructions appear later in the same chapter.
+- [DRAGEN TSO500 v2.5 metrics output](https://support-docs.illumina.com/SW/DRAGEN_TSO500_v2.5/Content/SW/TSO500/MetricsOutput_TSO500v2.htm) describes `MetricsOutput.tsv`, including expanded library QC. The [v2.6 QC guide](https://help.tso500software.illumina.com/dragen-tso-500-guides/dragen-tso-500-v2.6/overview-1/quality-control) distinguishes run, library, and endpoint metrics.
+- [TSO500 v2.0 Local App guide, document 1000000095997 v02](https://www.illumina.com/content/dam/illumina-support/documents/documentation/software_documentation/trusight/trusight-oncology-500/trusight-oncology-500-local-app-v2-user-guide-1000000095997-02.pdf#page=26) is the source for the first normalized benchmark profile. Printed pages 23–24 list distinct small variant, CNV, and RNA fusion checks. This is the Local App release, separate from the DRAGEN guides above.
+- [OPA GX export file table, MAN0018508 rev. K, p. 154](https://documents.thermofisher.com/TFS-Assets/LSG/manuals/MAN0018508_OncominePrecisionAssayGX_UG.pdf#page=154) lists `Info.csv` for both Sample Summary and Run Summary. [Genexus Integrated Sequencer guide, MAN0017910 rev. P, p. 194](https://documents.thermofisher.com/TFS-Assets/LSG/manuals/MAN0017910_GenexusIntegratedSequencer_UG.pdf#page=194) lists barcode-prefixed `*.stats.cov.txt` names by library type.

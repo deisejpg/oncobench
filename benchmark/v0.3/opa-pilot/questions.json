@@ -1,0 +1,5 @@
+{
+  "O01": "For each named DNA library in the two-run manifest, classify its MAPD as MISSING or REPORTED. Key findings and evidence by library_id. Cite the MAPD observation for each library, including its value.",
+  "O02": "Both runs reuse the same barcode. Which DNA library has the higher reported percent end-to-end reads? Put its library_id under findings.higher_end_to_end. Key evidence by library_id and cite the end-to-end observation for both libraries.",
+  "O03": "For CONTROL-DEMO-02, are DNA mapped reads higher than RNA mapped fusion reads? Put HIGHER, EQUAL, or LOWER under findings.dna_vs_rna. Use evidence keys dna and rna. Cite the DNA mapped_reads and RNA mapped_fusion_reads observations, respectively."
+}

@@ -1,0 +1,47 @@
+Apply policy v1 to the sample ID supplied for the task. Return a JSON object with these keys:
+
+- `sample_id` and `run_id` identify the CSV record.
+- `status` is `PASS`, `FAIL`, or `INCOMPLETE`.
+- `failing_fields` and `missing_fields` are arrays of exact metric names. Use an empty array when there are none.
+- `evidence` is an array with one object per metric. Each has `field`, `value`, `operator`, and `threshold`. Use the exact metric name for `field`, a decimal string for a reported `value`, JSON `null` for a blank cell, `>=` or `<=` for the rule operator, and a decimal string for the threshold.
+
+QC policy
+
+# Fictional benchmark QC policy (v1)
+
+This policy is a deliberately artificial rubric for testing whether software can apply written rules to fictional human oncology reports. It is not an assay validation, clinical release criterion, or recommendation for laboratory practice.
+
+| Metric | Toy acceptance rule |
+| --- | --- |
+| `mean_target_depth_x` | At least 150 |
+| `mapped_reads_pct` | At least 85 |
+| `duplicate_reads_pct` | At most 40 |
+
+All thresholds are inclusive. Apply the rules to the reported numbers without rounding.
+
+## Sample-level classification
+
+- `FAIL`: at least one observed metric violates its rule, even if another metric is missing.
+- `INCOMPLETE`: no observed metric violates its rule, but at least one required metric is missing.
+- `PASS`: all three required metrics are present and satisfy their rules.
+
+Report each violating metric and each missing metric separately. Evidence should identify the sample, metric, reported value (or missing status), and applicable rule. A failure does not erase missing information.
+
+Invalid data (such as a negative depth or a percentage above 100) is outside this dataset's benchmark scope and must not be silently interpreted as an ordinary QC result.
+
+CSV records
+
+sample_id,run_id,mean_target_depth_x,mapped_reads_pct,duplicate_reads_pct
+ONC001,RUN01,320,96,12
+ONC002,RUN01,149,95,14
+ONC003,RUN01,280,84.9,15
+ONC004,RUN01,270,94,40.1
+ONC005,RUN02,150,85,40
+ONC006,RUN02,,92,18
+ONC007,RUN02,220,,
+ONC008,RUN02,120,80,45
+ONC009,RUN03,130,,20
+ONC010,RUN03,151,85.1,39.9
+
+Sample ID: ONC010
+Question: Compare this sample’s values with each policy limit. What QC status follows?

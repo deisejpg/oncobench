@@ -1,0 +1,2 @@
+# The OPA manifest pins these exact bytes, including line endings.
+/benchmark/v0.3/fixtures/opa-synthetic/** -text

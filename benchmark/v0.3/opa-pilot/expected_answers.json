@@ -1,0 +1,23 @@
+{
+  "O01": {
+    "findings": {"DEMO-DNA-01": "MISSING", "DEMO-DNA-02": "REPORTED"},
+    "evidence": {
+      "DEMO-DNA-01": {"file": "Info.csv", "line": 3, "value": null},
+      "DEMO-DNA-02": {"file": "run-02/Info.csv", "line": 3, "value": "0"}
+    }
+  },
+  "O02": {
+    "findings": {"higher_end_to_end": "DEMO-DNA-02"},
+    "evidence": {
+      "DEMO-DNA-01": {"file": "control-demo-01.stats.cov.txt", "line": 1, "value": "49.999"},
+      "DEMO-DNA-02": {"file": "run-02/control-demo-02.stats.cov.txt", "line": 1, "value": "75"}
+    }
+  },
+  "O03": {
+    "findings": {"dna_vs_rna": "HIGHER"},
+    "evidence": {
+      "dna": {"file": "run-02/Info.csv", "line": 4, "value": "380000"},
+      "rna": {"file": "run-02/Info.csv", "line": 8, "value": "23000"}
+    }
+  }
+}

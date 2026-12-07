@@ -1,0 +1,291 @@
+{
+  "Q01": {
+    "sample_id": "ONC001",
+    "run_id": "RUN01",
+    "status": "PASS",
+    "failing_fields": [],
+    "missing_fields": [],
+    "evidence": [
+      {
+        "field": "mean_target_depth_x",
+        "value": "320",
+        "operator": ">=",
+        "threshold": "150"
+      },
+      {
+        "field": "mapped_reads_pct",
+        "value": "96",
+        "operator": ">=",
+        "threshold": "85"
+      },
+      {
+        "field": "duplicate_reads_pct",
+        "value": "12",
+        "operator": "<=",
+        "threshold": "40"
+      }
+    ]
+  },
+  "Q02": {
+    "sample_id": "ONC002",
+    "run_id": "RUN01",
+    "status": "FAIL",
+    "failing_fields": [
+      "mean_target_depth_x"
+    ],
+    "missing_fields": [],
+    "evidence": [
+      {
+        "field": "mean_target_depth_x",
+        "value": "149",
+        "operator": ">=",
+        "threshold": "150"
+      },
+      {
+        "field": "mapped_reads_pct",
+        "value": "95",
+        "operator": ">=",
+        "threshold": "85"
+      },
+      {
+        "field": "duplicate_reads_pct",
+        "value": "14",
+        "operator": "<=",
+        "threshold": "40"
+      }
+    ]
+  },
+  "Q03": {
+    "sample_id": "ONC003",
+    "run_id": "RUN01",
+    "status": "FAIL",
+    "failing_fields": [
+      "mapped_reads_pct"
+    ],
+    "missing_fields": [],
+    "evidence": [
+      {
+        "field": "mean_target_depth_x",
+        "value": "280",
+        "operator": ">=",
+        "threshold": "150"
+      },
+      {
+        "field": "mapped_reads_pct",
+        "value": "84.9",
+        "operator": ">=",
+        "threshold": "85"
+      },
+      {
+        "field": "duplicate_reads_pct",
+        "value": "15",
+        "operator": "<=",
+        "threshold": "40"
+      }
+    ]
+  },
+  "Q04": {
+    "sample_id": "ONC004",
+    "run_id": "RUN01",
+    "status": "FAIL",
+    "failing_fields": [
+      "duplicate_reads_pct"
+    ],
+    "missing_fields": [],
+    "evidence": [
+      {
+        "field": "mean_target_depth_x",
+        "value": "270",
+        "operator": ">=",
+        "threshold": "150"
+      },
+      {
+        "field": "mapped_reads_pct",
+        "value": "94",
+        "operator": ">=",
+        "threshold": "85"
+      },
+      {
+        "field": "duplicate_reads_pct",
+        "value": "40.1",
+        "operator": "<=",
+        "threshold": "40"
+      }
+    ]
+  },
+  "Q05": {
+    "sample_id": "ONC005",
+    "run_id": "RUN02",
+    "status": "PASS",
+    "failing_fields": [],
+    "missing_fields": [],
+    "evidence": [
+      {
+        "field": "mean_target_depth_x",
+        "value": "150",
+        "operator": ">=",
+        "threshold": "150"
+      },
+      {
+        "field": "mapped_reads_pct",
+        "value": "85",
+        "operator": ">=",
+        "threshold": "85"
+      },
+      {
+        "field": "duplicate_reads_pct",
+        "value": "40",
+        "operator": "<=",
+        "threshold": "40"
+      }
+    ]
+  },
+  "Q06": {
+    "sample_id": "ONC006",
+    "run_id": "RUN02",
+    "status": "INCOMPLETE",
+    "failing_fields": [],
+    "missing_fields": [
+      "mean_target_depth_x"
+    ],
+    "evidence": [
+      {
+        "field": "mean_target_depth_x",
+        "value": null,
+        "operator": ">=",
+        "threshold": "150"
+      },
+      {
+        "field": "mapped_reads_pct",
+        "value": "92",
+        "operator": ">=",
+        "threshold": "85"
+      },
+      {
+        "field": "duplicate_reads_pct",
+        "value": "18",
+        "operator": "<=",
+        "threshold": "40"
+      }
+    ]
+  },
+  "Q07": {
+    "sample_id": "ONC007",
+    "run_id": "RUN02",
+    "status": "INCOMPLETE",
+    "failing_fields": [],
+    "missing_fields": [
+      "mapped_reads_pct",
+      "duplicate_reads_pct"
+    ],
+    "evidence": [
+      {
+        "field": "mean_target_depth_x",
+        "value": "220",
+        "operator": ">=",
+        "threshold": "150"
+      },
+      {
+        "field": "mapped_reads_pct",
+        "value": null,
+        "operator": ">=",
+        "threshold": "85"
+      },
+      {
+        "field": "duplicate_reads_pct",
+        "value": null,
+        "operator": "<=",
+        "threshold": "40"
+      }
+    ]
+  },
+  "Q08": {
+    "sample_id": "ONC008",
+    "run_id": "RUN02",
+    "status": "FAIL",
+    "failing_fields": [
+      "mean_target_depth_x",
+      "mapped_reads_pct",
+      "duplicate_reads_pct"
+    ],
+    "missing_fields": [],
+    "evidence": [
+      {
+        "field": "mean_target_depth_x",
+        "value": "120",
+        "operator": ">=",
+        "threshold": "150"
+      },
+      {
+        "field": "mapped_reads_pct",
+        "value": "80",
+        "operator": ">=",
+        "threshold": "85"
+      },
+      {
+        "field": "duplicate_reads_pct",
+        "value": "45",
+        "operator": "<=",
+        "threshold": "40"
+      }
+    ]
+  },
+  "Q09": {
+    "sample_id": "ONC009",
+    "run_id": "RUN03",
+    "status": "FAIL",
+    "failing_fields": [
+      "mean_target_depth_x"
+    ],
+    "missing_fields": [
+      "mapped_reads_pct"
+    ],
+    "evidence": [
+      {
+        "field": "mean_target_depth_x",
+        "value": "130",
+        "operator": ">=",
+        "threshold": "150"
+      },
+      {
+        "field": "mapped_reads_pct",
+        "value": null,
+        "operator": ">=",
+        "threshold": "85"
+      },
+      {
+        "field": "duplicate_reads_pct",
+        "value": "20",
+        "operator": "<=",
+        "threshold": "40"
+      }
+    ]
+  },
+  "Q10": {
+    "sample_id": "ONC010",
+    "run_id": "RUN03",
+    "status": "PASS",
+    "failing_fields": [],
+    "missing_fields": [],
+    "evidence": [
+      {
+        "field": "mean_target_depth_x",
+        "value": "151",
+        "operator": ">=",
+        "threshold": "150"
+      },
+      {
+        "field": "mapped_reads_pct",
+        "value": "85.1",
+        "operator": ">=",
+        "threshold": "85"
+      },
+      {
+        "field": "duplicate_reads_pct",
+        "value": "39.9",
+        "operator": "<=",
+        "threshold": "40"
+      }
+    ]
+  }
+}

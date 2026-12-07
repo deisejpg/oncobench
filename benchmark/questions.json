@@ -1,0 +1,42 @@
+{
+  "Q01": {
+    "sample_id": "ONC001",
+    "question": "Which QC status applies to this sample under policy v1?"
+  },
+  "Q02": {
+    "sample_id": "ONC002",
+    "question": "Determine this sample’s QC status and identify any failing fields."
+  },
+  "Q03": {
+    "sample_id": "ONC003",
+    "question": "What QC status follows from this sample’s reported values at their original precision?"
+  },
+  "Q04": {
+    "sample_id": "ONC004",
+    "question": "Apply the QC limits to this sample. Which status and failing fields should be reported?"
+  },
+  "Q05": {
+    "sample_id": "ONC005",
+    "question": "How do the inclusive limits apply to this sample’s QC classification?"
+  },
+  "Q06": {
+    "sample_id": "ONC006",
+    "question": "What QC status can you assign to this sample based on the metrics the report provides?"
+  },
+  "Q07": {
+    "sample_id": "ONC007",
+    "question": "Classify this sample and identify every metric for which the report supplies no value."
+  },
+  "Q08": {
+    "sample_id": "ONC008",
+    "question": "Which QC status applies to this sample, and which metrics violate their rules?"
+  },
+  "Q09": {
+    "sample_id": "ONC009",
+    "question": "What QC status applies to this sample when you account for both observed values and blank cells?"
+  },
+  "Q10": {
+    "sample_id": "ONC010",
+    "question": "Compare this sample’s values with each policy limit. What QC status follows?"
+  }
+}

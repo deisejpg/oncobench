@@ -1,0 +1,9 @@
+{
+  "workflow": "TSO500 Local App 2.0",
+  "library": "DNA",
+  "metrics": {
+    "MEDIAN_EXON_COVERAGE": "150",
+    "PCT_EXON_50X": "89.999",
+    "MEDIAN_INSERT_SIZE": null
+  }
+}

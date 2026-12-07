@@ -1,0 +1,37 @@
+{
+  "M01": {
+    "findings": {"RUN01": 3, "RUN02": 1, "RUN03": 1},
+    "evidence": {
+      "ONC002": {"mean_target_depth_x": "149"},
+      "ONC003": {"mapped_reads_pct": "84.9"},
+      "ONC004": {"duplicate_reads_pct": "40.1"},
+      "ONC008": {"mean_target_depth_x": "120", "mapped_reads_pct": "80", "duplicate_reads_pct": "45"},
+      "ONC009": {"mean_target_depth_x": "130"}
+    }
+  },
+  "M02": {
+    "findings": {"ONC001": "PASS", "ONC005": "PASS", "ONC010": "PASS"},
+    "evidence": {
+      "ONC001": {"mean_target_depth_x": "320", "mapped_reads_pct": "96", "duplicate_reads_pct": "12"},
+      "ONC005": {"mean_target_depth_x": "150", "mapped_reads_pct": "85", "duplicate_reads_pct": "40"},
+      "ONC010": {"mean_target_depth_x": "151", "mapped_reads_pct": "85.1", "duplicate_reads_pct": "39.9"}
+    }
+  },
+  "M03": {
+    "findings": {"ONC007": "INCOMPLETE", "ONC009": "FAIL"},
+    "evidence": {
+      "ONC007": {"mean_target_depth_x": "220", "mapped_reads_pct": null, "duplicate_reads_pct": null},
+      "ONC009": {"mean_target_depth_x": "130", "mapped_reads_pct": null, "duplicate_reads_pct": "20"}
+    }
+  },
+  "M04": {
+    "findings": {"ONC007": "MISSING_METRIC", "ONC999": "UNKNOWN_SAMPLE"},
+    "evidence": {"ONC007": {"mapped_reads_pct": null}}
+  },
+  "M05": {
+    "findings": {"ONC008": 3},
+    "evidence": {
+      "ONC008": {"mean_target_depth_x": "120", "mapped_reads_pct": "80", "duplicate_reads_pct": "45"}
+    }
+  }
+}

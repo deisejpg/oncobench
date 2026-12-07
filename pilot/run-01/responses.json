@@ -1,0 +1,29 @@
+{
+  "Q01": {
+    "sample_id": "ONC001",
+    "run_id": "RUN01",
+    "status": "PASS",
+    "failing_fields": [],
+    "missing_fields": [],
+    "evidence": [
+      {
+        "field": "mean_target_depth_x",
+        "value": "320",
+        "operator": ">=",
+        "threshold": "150"
+      },
+      {
+        "field": "mapped_reads_pct",
+        "value": "96",
+        "operator": ">=",
+        "threshold": "85"
+      },
+      {
+        "field": "duplicate_reads_pct",
+        "value": "12",
+        "operator": "<=",
+        "threshold": "40"
+      }
+    ]
+  }
+}

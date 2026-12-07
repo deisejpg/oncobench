@@ -1,0 +1,6 @@
+__pycache__/
+.venv-mcp/
+/baseline-run-*/
+/mcp-run-*/
+/multirecord-run-*/
+/opa-pilot-run-*/

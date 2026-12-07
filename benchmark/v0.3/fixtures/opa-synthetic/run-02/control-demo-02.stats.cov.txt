@@ -1,0 +1,2 @@
+Percent end-to-end reads: 75%
+Total assigned amplicon reads: 350000

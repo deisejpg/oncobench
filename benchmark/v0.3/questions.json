@@ -1,0 +1,7 @@
+{
+  "M01": "Count FAIL samples in every run under QC policy v1. In findings, map each run ID to its integer FAIL count. In evidence, cite each FAIL sample with only its observed metrics that violate a threshold. Omit blank and passing metrics.",
+  "M02": "Which samples meet all three thresholds without rounding? In findings, map every qualifying sample ID to PASS. In evidence, give all three metrics for each qualifying sample.",
+  "M03": "Which samples have missing mapped-read measurements, and what is their QC status? In findings, map each matching sample ID to its QC status. In evidence, give all three metrics for each matching sample.",
+  "M04": "Can the mapped-read measurement for ONC007 be compared with ONC999? In findings, use ONC007 and ONC999 as the only keys under findings. Give one label per ID: REPORTED, MISSING_METRIC, or UNKNOWN_SAMPLE for mapped reads. In evidence, include the mapped-read field for each ID that exists in the CSV.",
+  "M05": "Which samples fail more than one QC rule? In findings, map each matching sample ID to its integer count of failing metrics. In evidence, cite every failing metric for each matching sample."
+}
